@@ -7,7 +7,6 @@ root.title("Virus Scanner")
 root.geometry("300x250")
 root.configure(bg="#172554")
 
-
 def msg():
     messagebox.showwarning("Alert!!", "Virus Threat")
     messagebox.showinfo("Alert!!", "Virus Threat")
